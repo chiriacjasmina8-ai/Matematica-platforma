@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactează platforma educațională Matematica+.">
+    <title>Contact | Matematica+</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <span class="logo-symbol">∑</span>
+            <span>Matematica<span class="logo-highlight">+</span></span>
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Acasă</a>
+            <a href="lectii.html">Lecții</a>
+            <a href="exercitii.html">Exerciții</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <a href="exercitii.html" class="nav-button">Exersează</a>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero page-hero">
+        <div class="container">
+            <span class="section-label">SUNtem AICI PENTRU TINE</span>
+            <h1>Hai să păstrăm legătura!</h1>
+            <p>
+                Ai întrebări, sugestii sau idei?
+                Completează formularul de mai jos.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container contact-layout">
+
+            <div class="contact-info">
+                <span class="section-label">CONTACTEAZĂ-NE</span>
+                <h2>Ne-ar plăcea să te auzim!</h2>
+                <p>
+                    Părerea ta ne ajută să îmbunătățim platforma
+                    și să facem matematica mai accesibilă.
+                </p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📚</div>
+                    <div>
+                        <h3>Platformă educațională</h3>
+                        <p>Matematica+ pentru clasele VII–IX</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h3>Locație</h3>
+                        <p>Chișinău, Republica Moldova</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <h3>Mesaje și sugestii</h3>
+                        <p>Folosește formularul alăturat.</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" onsubmit="showMessage(event)">
+                <h2>Trimite un mesaj</h2>
+
+                <label for="name">Numele tău</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Introdu numele" required>
+
+                <label for="email">Adresa de e-mail</label>
+                <input type="email" id="email" name="email"
+                       placeholder="exemplu@email.com" required>
+
+                <label for="subject">Subiectul</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Alege un subiect</option>
+                    <option value="lectii">Întrebări despre lecții</option>
+                    <option value="exercitii">Întrebări despre exerciții</option>
+                    <option value="suggestii">Sugestii</option>
+                    <option value="other">Alt subiect</option>
+                </select>
+
+                <label for="message">Mesajul tău</label>
+                <textarea id="message" name="message"
+                          rows="5" placeholder="Scrie mesajul aici..."
+                          required></textarea>
+
+                <button type="submit" class="button-primary">
+                    Trimite mesajul →
+                </button>
+
+                <p id="form-result" class="form-result"></p>
+            </form>
+
+        </div>
+    </section>
+
+    <section class="motivation">
+        <div class="container motivation-content">
+            <div>
+                <span class="section-label">MATEMATICA+</span>
+                <h2>Învățarea începe cu o întrebare.</h2>
+                <p>Descoperă, exersează și progresează în ritmul tău.</p>
+            </div>
+            <a href="index.html" class="button-primary">Pagina principală →</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-symbol">∑</span>
+                <span>Matematica<span class="logo-highlight">+</span></span>
+            </a>
+            <p>Matematica pe înțelesul tuturor.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Acasă</a>
+            <a href="lectii.html">Lecții</a>
+            <a href="exercitii.html">Exerciții</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Matematica+ | Platformă educațională
+    </div>
+</footer>
+
+<script>
+function showMessage(event) {
+    event.preventDefault();
+
+    document.getElementById("form-result").textContent =
+        "Mesajul a fost completat cu succes! Formularul este demonstrativ.";
+
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>

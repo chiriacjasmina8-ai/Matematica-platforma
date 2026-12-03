@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exerciții interactive de matematică pentru clasele VII-IX.">
+    <title>Exerciții | Matematica+</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <span class="logo-symbol">∑</span>
+            <span>Matematica<span class="logo-highlight">+</span></span>
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Acasă</a>
+            <a href="lectii.html">Lecții</a>
+            <a href="exercitii.html" class="active">Exerciții</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="lectii.html" class="nav-button">Învață</a>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero page-hero">
+        <div class="container">
+            <span class="section-label">CENTRUL DE PRACTICĂ</span>
+            <h1>Matematica se învață exersând!</h1>
+            <p>
+                Rezolvă exercițiile, verifică răspunsurile și
+                descoperă cât de bine stăpânești matematica.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">PROVOACĂ-TE</span>
+                <h2>Alege nivelul de dificultate</h2>
+                <p>Începe cu exerciții simple și avansează treptat.</p>
+            </div>
+
+            <div class="class-grid">
+
+                <article class="class-card">
+                    <div class="class-icon">🌱</div>
+                    <h3>Nivel începător</h3>
+                    <p>Calcule, fracții și operații cu numere raționale.</p>
+                    <a href="#quiz">Începe →</a>
+                </article>
+
+                <article class="class-card featured-card">
+                    <div class="class-icon">🚀</div>
+                    <h3>Nivel mediu</h3>
+                    <p>Ecuații, expresii algebrice și funcții.</p>
+                    <a href="#quiz">Începe →</a>
+                </article>
+
+                <article class="class-card">
+                    <div class="class-icon">🏆</div>
+                    <h3>Nivel avansat</h3>
+                    <p>Probleme complexe și raționament matematic.</p>
+                    <a href="#quiz">Începe →</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="subjects section-padding" id="quiz">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">TEST INTERACTIV</span>
+                <h2>Verifică-ți cunoștințele</h2>
+                <p>Alege varianta corectă pentru fiecare întrebare.</p>
+            </div>
+
+            <div class="quiz-container">
+
+                <div class="quiz-question">
+                    <span class="question-number">ÎNTREBAREA 1</span>
+                    <h3>Cât este rezultatul expresiei 3² + 4 × 2?</h3>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q1" value="a">
+                        <span>14</span>
+                    </label>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q1" value="b">
+                        <span>20</span>
+                    </label>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q1" value="c">
+                        <span>17</span>
+                    </label>
+                </div>
+
+                <div class="quiz-question">
+                    <span class="question-number">ÎNTREBAREA 2</span>
+                    <h3>Care este soluția ecuației 2x + 6 = 14?</h3>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q2" value="a">
+                        <span>x = 3</span>
+                    </label>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q2" value="b">
+                        <span>x = 4</span>
+                    </label>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q2" value="c">
+                        <span>x = 5</span>
+                    </label>
+                </div>
+
+                <div class="quiz-question">
+                    <span class="question-number">ÎNTREBAREA 3</span>
+                    <h3>Cât măsoară suma unghiurilor unui triunghi?</h3>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q3" value="a">
+                        <span>90°</span>
+                    </label>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q3" value="b">
+                        <span>180°</span>
+                    </label>
+
+                    <label class="answer-option">
+                        <input type="radio" name="q3" value="c">
+                        <span>360°</span>
+                    </label>
+                </div>
+
+                <button class="button-primary quiz-button" onclick="checkAnswers()">
+                    Verifică răspunsurile
+                </button>
+
+                <p id="quiz-result" class="quiz-result"></p>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="motivation">
+        <div class="container motivation-content">
+            <div>
+                <span class="section-label">FIECARE PAS CONTEAZĂ</span>
+                <h2>Nu renunța la prima încercare!</h2>
+                <p>Greșelile fac parte din procesul de învățare.</p>
+            </div>
+            <a href="lectii.html" class="button-primary">Revizuiește lecțiile →</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-symbol">∑</span>
+                <span>Matematica<span class="logo-highlight">+</span></span>
+            </a>
+            <p>Matematica pe înțelesul tuturor.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Acasă</a>
+            <a href="lectii.html">Lecții</a>
+            <a href="exercitii.html">Exerciții</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Matematica+ | Platformă educațională
+    </div>
+</footer>
+
+<script>
+function checkAnswers() {
+    const correctAnswers = {
+        q1: "c",
+        q2: "b",
+        q3: "b"
+    };
+
+    let score = 0;
+    let answered = 0;
+
+    for (let question in correctAnswers) {
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (selected) {
+            answered++;
+
+            if (selected.value === correctAnswers[question]) {
+                score++;
+            }
+        }
+    }
+
+    const result = document.getElementById("quiz-result");
+
+    if (answered < 3) {
+        result.textContent = "Răspunde la toate cele 3 întrebări!";
+        return;
+    }
+
+    result.textContent =
+        "Ai obținut " + score + " din 3 răspunsuri corecte!";
+}
+</script>
+
+</body>
+</html>
